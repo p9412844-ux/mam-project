@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Dearest Mam</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="animation-container" id="animationContainer"></div>
+
+    <div class="main-container">
+        <div class="intro-box" id="introBox">
+            <h1 class="cursive-title">Assalamu Alaikum, Mam ✨</h1>
+            <p>I have designed something special to express how much you mean to me.</p>
+            <button class="magic-btn" onclick="startSurprise()">Click to Open 💖</button>
+        </div>
+
+        <div class="envelope-wrapper hidden" id="envelopeWrapper">
+            <div class="envelope" onclick="revealCard()">
+                <div class="flap"></div>
+                <div class="front"></div>
+                
+                <div class="card" id="mainCard">
+                    <div class="image-holder">
+                        <img src="images/mam-pic.jpeg" alt="To My Beautiful Mam" onerror="this.style.display='none'">
+                    </div>
+                    
+                    <h2 class="cursive-title">To My Dearest Mam,</h2>
+                    <h3 class="subtitle">MAM UME HABIBA ❤️</h3>  
+                    <p class="message-text">
+    Aap jaisa teacher milna kisi nemat se kam nahi. Aap sirf ek teacher nahi, ek behtareen mentor hain.
+    <br>
+    <span class="highlight">Thank you so much, Mam g ❤️🫀</span>
+    <br><br>
+ Ye chota sa project aapki mohabbat aur guidance ke shukriya ke taur par hai. 🥰
+    <br>
+    <em>I hope ye aapko pasand aayega!</em> 🥰
+    <br><br>
+    Allah pak aapko hamesha khush aur kamyab rakhe. 🤲🏻 Ameen sum Ameen 🤲🏻 ❤️
+</p>
+<p class="signature">With respect and gratitude,<br><strong style="color: palevioletred;">Huma zahid</strong></p>
+                </div>
+            </div>
+            <p class="hint-text" id="hintText">Tap the envelope to open the letter ✨</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
